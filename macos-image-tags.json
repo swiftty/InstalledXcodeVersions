@@ -5,13 +5,13 @@
     "tag_name": "xcode-27-arm64/20261123.0387"
   },
   {
-    "html_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20261130.0538",
-    "name": "macos-26-arm64 (20261130) Image Update",
-    "tag_name": "macos-26-arm64/20261130.0538"
+    "html_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20261207.0551",
+    "name": "macos-26-arm64 (20261207) Image Update",
+    "tag_name": "macos-26-arm64/20261207.0551"
   },
   {
-    "html_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20261130.0572",
-    "name": "macos-15-arm64 (20261130) Image Update",
-    "tag_name": "macos-15-arm64/20261130.0572"
+    "html_url": "https://github.com/actions/runner-images/releases/tag/macos-15-arm64/20261207.0585",
+    "name": "macos-15-arm64 (20261207) Image Update",
+    "tag_name": "macos-15-arm64/20261207.0585"
   }
 ]
