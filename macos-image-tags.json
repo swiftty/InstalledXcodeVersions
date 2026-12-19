@@ -1,8 +1,8 @@
 [
   {
-    "html_url": "https://github.com/actions/runner-images/releases/tag/xcode-27-arm64/20261123.0387",
-    "name": "xcode-27-arm64 (20261123) Image Update",
-    "tag_name": "xcode-27-arm64/20261123.0387"
+    "html_url": "https://github.com/actions/runner-images/releases/tag/xcode-27-arm64/20261216.0451",
+    "name": "xcode-27-arm64 (20261216) Image Update",
+    "tag_name": "xcode-27-arm64/20261216.0451"
   },
   {
     "html_url": "https://github.com/actions/runner-images/releases/tag/macos-26-arm64/20261207.0551",

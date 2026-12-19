@@ -1,5 +1,25 @@
 [
   {
+    "link": "27.3_Release_Candidate",
+    "symlinks": [
+      "27.3"
+    ],
+    "sha256": "7307a3ab8971f034b243b66acec488dfa7d783c64338aed7f85bbd4236ee93b0",
+    "version": "27.3",
+    "build": "27C47",
+    "info": {
+      "release": {
+        "release": true
+      },
+      "release_note_url": "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes",
+      "date": {
+        "day": 14,
+        "month": 12,
+        "year": 2026
+      }
+    }
+  },
+  {
     "link": "27.2",
     "symlinks": null,
     "sha256": "c28b05526225394fa4017d7f9919c1c898822713edca68872cb4701599f01978",
